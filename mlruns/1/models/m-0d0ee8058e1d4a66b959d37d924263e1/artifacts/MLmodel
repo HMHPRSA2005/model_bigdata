@@ -1,0 +1,22 @@
+artifact_path: file:D:/PROJECT/Bigdata/mlruns/1/models/m-0d0ee8058e1d4a66b959d37d924263e1/artifacts
+flavors:
+  catboost:
+    catboost_version: 1.2.10
+    code: null
+    data: model.cb
+    model_type: CatBoostRegressor
+    save_format: cbm
+  python_function:
+    data: model.cb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.catboost
+    python_version: 3.14.3
+mlflow_version: 3.12.0
+model_id: m-0d0ee8058e1d4a66b959d37d924263e1
+model_size_bytes: 259160
+model_uuid: m-0d0ee8058e1d4a66b959d37d924263e1
+prompts: null
+run_id: c17e0fd13d6240908aadda696d727951
+utc_time_created: '2026-05-19 09:43:19.486235'
